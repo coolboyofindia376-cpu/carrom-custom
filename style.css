@@ -1,0 +1,10 @@
+
+body{
+  text-align:center;
+  font-family:Arial;
+  background:#e6c48f;
+}
+canvas{
+  background:#d8b27a;
+  border:8px solid #6b3e1e;
+}
